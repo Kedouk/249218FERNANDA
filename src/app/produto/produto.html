@@ -1,0 +1,17 @@
+<link rel="stylesheet" href="produto.css">
+
+<div *ngIf="produtos.length === 0" class="no-products">
+  Nenhum produto disponível no momento
+</div>
+
+<div *ngFor="let p of produtos" class="product-card">
+  <h3>{{ p.nome }}</h3>
+  <p class="price">Preço: R$ {{ p.preco.toFixed(2) }}</p>
+  
+  <button 
+    [disabled]="!p.emEstoque" 
+    [ngClass]="{'btn-disabled': !p.emEstoque, 'btn-buy': p.emEstoque}"
+    (click)="comprar(p.id)">
+    {{ p.emEstoque ? 'Comprar' : 'Esgotado' }}
+  </button>
+</div>

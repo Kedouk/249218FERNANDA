@@ -1,0 +1,9 @@
+<link rel="stylesheet" href="produto-detalhe.css">
+
+<div *ngIf="produto">
+  <h2>{{ produto.nome }}</h2>
+  <p>Descrição: {{ produto.descricao }}</p>
+  <p>Preço: R$ {{ produto.preco }}</p>
+  <p>Estoque: {{ produto.emEstoque ? 'Disponível' : 'Indisponível' }}</p>
+  <a routerLink="/produtos">Voltar para lista</a>
+</div>

@@ -1,0 +1,33 @@
+nav {
+  display: flex;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border-bottom: 1px solid #f8bbd0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #880e4f;
+  font-weight: 500;
+  padding: 8px 18px;
+  margin: 0 5px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #fce4ec;
+  color: #ad1457;
+}
+
+.active-link {
+  background-color: #f8bbd0;
+  color: #880e4f !important;
+}
+
+router-outlet {
+  display: block;
+  margin-top: 20px;
+}
